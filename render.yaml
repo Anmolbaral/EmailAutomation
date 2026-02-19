@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: email-triage
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m src.main
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+      # Gmail Account 1
+      - key: GMAIL_ADDRESS1
+        sync: false
+      - key: GMAIL_APP_PASSWORD1
+        sync: false
+      # Gmail Account 2
+      - key: GMAIL_ADDRESS2
+        sync: false
+      - key: GMAIL_APP_PASSWORD2
+        sync: false
+      # Gmail Account 3
+      - key: GMAIL_ADDRESS3
+        sync: false
+      - key: GMAIL_APP_PASSWORD3
+        sync: false
+      # Supabase
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      # OpenAI
+      - key: OPENAI_API_KEY
+        sync: false

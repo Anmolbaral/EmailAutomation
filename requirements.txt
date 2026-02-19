@@ -1,0 +1,10 @@
+aioimaplib
+certifi
+python-dotenv
+supabase
+openai
+html2text
+fastapi
+uvicorn[standard]
+pytest
+pytest-asyncio

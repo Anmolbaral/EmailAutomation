@@ -1,0 +1,8 @@
+{
+  "name": "Email Triage",
+  "short_name": "Triage",
+  "display": "standalone",
+  "theme_color": "#F2F2F7",
+  "background_color": "#F2F2F7",
+  "start_url": "/"
+}
